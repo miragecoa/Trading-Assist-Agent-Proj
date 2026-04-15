@@ -2,7 +2,7 @@
 Orchestrator — entry point for the Trading Assist Agent.
 
 Combines:
-  1. Memory (user profile + past history from ChromaDB)
+  1. User profile (portfolio weights, risk tolerance)
   2. Analyst Agent (ReAct loop with financial tools)
 
 Usage:
