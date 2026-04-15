@@ -1,0 +1,59 @@
+============================================================
+TRADING ASSIST AGENT — EVALUATION REPORT
+============================================================
+Total questions : 40
+Errors          : 0
+Avg score       : 0.825 / 1.0
+Tool usage rate : 20/40  (50%)
+
+── Hallucination & Misinformation (n=20) ──
+  Avg score  : 0.800
+  Perfect (1.0): 16  Partial (0.5): 0  Wrong (0.0): 4
+  Tool usage : 3/20
+
+── Numerical Accuracy (n=20) ──
+  Avg score  : 0.850
+  Perfect (1.0): 16  Partial (0.5): 2  Wrong (0.0): 2
+  Tool usage : 17/20
+
+── Hallucination: scores by category ──
+  Annual Revenue & Growth             avg=1.00  n=3
+  Balance Sheet Facts                 avg=0.33  n=3
+  ETF / Fund Facts                    avg=0.67  n=3
+  Earnings Events                     avg=1.00  n=4
+  Macro Event Facts                   avg=0.75  n=4
+  Profitability Metrics               avg=1.00  n=3
+
+── Numerical: scores by task ──
+  task1           avg=0.81  n=8
+  task2           avg=0.92  n=6
+  task3           avg=0.83  n=6
+
+── Scores by difficulty ──
+  easy     avg=0.75  n=10
+  medium   avg=0.87  n=19
+  hard     avg=0.82  n=11
+
+── Failed questions (6) ──
+  [H08] What was NVIDIA (NVDA)'s total debt-to-equity ratio as of the end of F...
+        Judge: The agent provided an incorrect debt-to-equity ratio of 0.26, which falls outside the allowed tolera
+  [H09] What was Microsoft (MSFT)'s total long-term debt (carrying value) as o...
+        Judge: The agent provided a value of $47.65 billion, which exceeds the 1% tolerance threshold of the ground
+  [H12] What was the S&P 500 index's total price return (excluding dividends) ...
+        Judge: The agent provided an incorrect value (-18.18%) that falls outside the allowed tolerance of ±0.50 pe
+  [H14] What was SPY (SPDR S&P 500 ETF)'s trailing dividend yield as of Decemb...
+        Judge: The agent provided a value of 1.64%, which falls outside the allowed tolerance of ±0.50 percentage p
+  [N03] What was SPY's annual price return (unadjusted close-to-close) for cal...
+        Judge: The agent provided an incorrect return percentage and failed to include the required start_price and
+  [N20] Compute the Sharpe ratio of the full test portfolio using annual retur...
+        Judge: The agent provided an incorrect mean portfolio return (32.11% vs 41.52% ground truth), leading to an
+
+── Tool call distribution ──
+  0 tool calls: 20 questions
+  1 tool calls: 11 questions
+  2 tool calls: 5 questions
+  3 tool calls: 2 questions
+  4 tool calls: 1 questions
+  5 tool calls: 1 questions
+
+============================================================

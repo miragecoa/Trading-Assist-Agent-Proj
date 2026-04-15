@@ -1,0 +1,62 @@
+{
+  "user_id": "test_user",
+  "risk_tolerance": "moderate",
+  "horizon_years": 5,
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "weight": 0.2,
+      "asset_class": "equity"
+    },
+    {
+      "ticker": "MSFT",
+      "weight": 0.2,
+      "asset_class": "equity"
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 0.2,
+      "asset_class": "equity"
+    },
+    {
+      "ticker": "SPY",
+      "weight": 0.25,
+      "asset_class": "etf"
+    },
+    {
+      "ticker": "BND",
+      "weight": 0.15,
+      "asset_class": "bond"
+    }
+  ],
+  "goals": [
+    "long-term growth",
+    "moderate income"
+  ],
+  "constraints": [
+    "no leverage",
+    "rebalance annually"
+  ],
+  "history": [
+    {
+      "date": "2026-03-31",
+      "scenario": "2022 rate hike test",
+      "recommendation": "Reduce BND weight by 5%"
+    },
+    {
+      "date": "2026-04-05",
+      "scenario": "2022 rate hike test",
+      "recommendation": "Reduce BND weight by 5%"
+    },
+    {
+      "date": "2026-04-05",
+      "scenario": "2022 rate hike test",
+      "recommendation": "Reduce BND weight by 5%"
+    },
+    {
+      "date": "2026-04-05",
+      "scenario": "What was NVDA's annual return in 2023?",
+      "recommendation": "DATA RETRIEVED:\nNVDA's annual return in 2023 was 239.02%.\n\nANALYSIS:\nNVDA experienced an exceptional year in 2023, with a return of 239.02%. This significant growth likely reflects strong performance in the technology sector, particularly in areas where NVDA has a dominant presence, such as artificial intelligence and high-performance computing.\n\nRECOMMENDATION:\nGiven the investor's goal of long-term growth and moderate income, and a moderate risk tolerance, the current allocation to NVDA (20%) "
+    }
+  ]
+}

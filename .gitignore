@@ -1,0 +1,27 @@
+# Environments
+env/
+.env
+*.env
+
+# Claude Code internals
+.claude/
+
+# Playwright MCP cache
+.playwright-mcp/
+
+# Submission folder
+submission/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Data / ChromaDB
+data/chroma/
+
+# Temp files
+smoke_test.py
+1.png
+2.png

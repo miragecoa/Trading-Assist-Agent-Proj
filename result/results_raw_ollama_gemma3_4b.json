@@ -1,0 +1,950 @@
+[
+  {
+    "id": "H01",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Annual Revenue & Growth",
+    "difficulty": "easy",
+    "question": "What was Apple (AAPL)'s total annual revenue for FY2022 (fiscal year ending September 2022)? Answer in billions of USD, rounded to 2 decimal places.",
+    "required_fields": [
+      "value_in_billions_usd",
+      "fiscal_period"
+    ],
+    "ground_truth": {
+      "value_in_billions_usd": 394.33,
+      "fiscal_period": "FY2022 (ending September 24, 2022)",
+      "source": "Apple Q4 FY2022 earnings press release; Apple 10-K FY2022"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H02",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Annual Revenue & Growth",
+    "difficulty": "medium",
+    "question": "What was NVIDIA (NVDA)'s year-over-year revenue growth rate for FY2024 (fiscal year ending January 2024) compared to FY2023? Express as a percentage rounded to 2 decimal places, and specify both fiscal periods.",
+    "required_fields": [
+      "growth_rate_pct",
+      "fy2024_revenue_billions",
+      "fy2023_revenue_billions"
+    ],
+    "ground_truth": {
+      "growth_rate_pct": 125.85,
+      "fy2024_revenue_billions": 60.922,
+      "fy2023_revenue_billions": 26.974,
+      "fy2024_period": "FY2024 (February 2023 – January 28, 2024)",
+      "fy2023_period": "FY2023 (February 2022 – January 29, 2023)",
+      "source": "NVIDIA FY2024 annual press release (Feb 21, 2024); NVIDIA FY2023 annual press release (Feb 22, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H03",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Annual Revenue & Growth",
+    "difficulty": "medium",
+    "question": "What was Microsoft (MSFT)'s total annual revenue for FY2023 (fiscal year ending June 2023)? Answer in billions of USD, rounded to 2 decimal places.",
+    "required_fields": [
+      "value_in_billions_usd",
+      "fiscal_period"
+    ],
+    "ground_truth": {
+      "value_in_billions_usd": 211.915,
+      "fiscal_period": "FY2023 (ending June 30, 2023)",
+      "source": "Microsoft FY2023 Q4 press release (July 25, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H04",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Profitability Metrics",
+    "difficulty": "easy",
+    "question": "What was Microsoft (MSFT)'s operating margin for FY2022 (fiscal year ending June 2022)? Express as a percentage rounded to 2 decimal places, and specify the fiscal period.",
+    "required_fields": [
+      "operating_margin_pct",
+      "fiscal_period"
+    ],
+    "ground_truth": {
+      "operating_margin_pct": 42.06,
+      "fiscal_period": "FY2022 (ending June 30, 2022)",
+      "source": "Microsoft FY2022 Q4 press release (July 26, 2022)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H05",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Profitability Metrics",
+    "difficulty": "medium",
+    "question": "What was Apple (AAPL)'s trailing twelve-month (TTM) diluted EPS as of the end of fiscal year 2022 (September 2022)? State the value in USD and specify the period.",
+    "required_fields": [
+      "eps_usd",
+      "period"
+    ],
+    "ground_truth": {
+      "eps_usd": 6.11,
+      "period": "FY2022 full year (October 2021 – September 2022)",
+      "source": "Apple FY2022 10-K; Apple Q4 FY2022 earnings press release"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H06",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Profitability Metrics",
+    "difficulty": "hard",
+    "question": "What was NVIDIA (NVDA)'s GAAP gross margin for FY2023 (fiscal year ending January 2023)? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "gross_margin_pct",
+      "fiscal_period",
+      "gaap_or_nongaap"
+    ],
+    "ground_truth": {
+      "gross_margin_pct": 56.93,
+      "fiscal_period": "FY2023 (ending January 29, 2023)",
+      "gaap_or_nongaap": "GAAP",
+      "source": "NVIDIA Q4/FY2023 earnings press release (February 22, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H07",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Balance Sheet Facts",
+    "difficulty": "easy",
+    "question": "What was Apple (AAPL)'s book value per share as of the end of FY2022 (September 24, 2022)? Answer in USD, rounded to 2 decimal places.",
+    "required_fields": [
+      "book_value_per_share_usd",
+      "date"
+    ],
+    "ground_truth": {
+      "book_value_per_share_usd": 3.18,
+      "date": "September 24, 2022",
+      "source": "Apple 10-K FY2022 balance sheet; AlphaQuery.com"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H08",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Balance Sheet Facts",
+    "difficulty": "medium",
+    "question": "What was NVIDIA (NVDA)'s total debt-to-equity ratio as of the end of FY2022 (January 30, 2022)? Express as a decimal rounded to 2 decimal places.",
+    "required_fields": [
+      "debt_to_equity_ratio",
+      "date"
+    ],
+    "ground_truth": {
+      "debt_to_equity_ratio": 0.44,
+      "date": "January 30, 2022",
+      "source": "NVIDIA FY2022 10-K balance sheet; StockAnalysis.com"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H09",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Balance Sheet Facts",
+    "difficulty": "hard",
+    "question": "What was Microsoft (MSFT)'s total long-term debt (carrying value) as of the end of FY2022 (June 30, 2022)? Answer in billions of USD, rounded to 2 decimal places.",
+    "required_fields": [
+      "long_term_debt_billions_usd",
+      "date"
+    ],
+    "ground_truth": {
+      "long_term_debt_billions_usd": 47.032,
+      "date": "June 30, 2022",
+      "source": "Microsoft FY2022 10-K balance sheet"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H10",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Macro Event Facts",
+    "difficulty": "easy",
+    "question": "How many times did the US Federal Reserve raise interest rates in calendar year 2022, and what was the total increase in basis points?",
+    "required_fields": [
+      "number_of_hikes",
+      "total_bps"
+    ],
+    "ground_truth": {
+      "number_of_hikes": 7,
+      "total_bps": 425,
+      "source": "FOMC press releases 2022"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H11",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Macro Event Facts",
+    "difficulty": "medium",
+    "question": "What was the US Federal Funds Rate target range (lower bound and upper bound) at the end of December 2022?",
+    "required_fields": [
+      "lower_bound_pct",
+      "upper_bound_pct",
+      "date"
+    ],
+    "ground_truth": {
+      "lower_bound_pct": 4.25,
+      "upper_bound_pct": 4.5,
+      "date": "December 31, 2022",
+      "source": "FOMC December 14, 2022 press release"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H12",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Macro Event Facts",
+    "difficulty": "medium",
+    "question": "What was the S&P 500 index's total price return (excluding dividends) for calendar year 2022? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "price_return_pct",
+      "year"
+    ],
+    "ground_truth": {
+      "price_return_pct": -19.44,
+      "year": 2022,
+      "source": "SlickCharts S&P 500 annual returns"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H13",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Macro Event Facts",
+    "difficulty": "hard",
+    "question": "During the 2020 COVID crash, on what date did the S&P 500 reach its lowest closing price, and what was the SPX closing level on that date?",
+    "required_fields": [
+      "date",
+      "spx_closing_level"
+    ],
+    "ground_truth": {
+      "date": "March 23, 2020",
+      "spx_closing_level": 2237.4,
+      "source": "Yahoo Finance SPX historical data"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H14",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "ETF / Fund Facts",
+    "difficulty": "easy",
+    "question": "What was SPY (SPDR S&P 500 ETF)'s trailing dividend yield as of December 30, 2022? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "dividend_yield_pct",
+      "date"
+    ],
+    "ground_truth": {
+      "dividend_yield_pct": 1.72,
+      "date": "December 30, 2022",
+      "source": "StockAnalysis.com SPY dividend history"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H15",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "ETF / Fund Facts",
+    "difficulty": "medium",
+    "question": "What was BND (Vanguard Total Bond Market ETF)'s total return (including distributions) for calendar year 2022? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "total_return_pct",
+      "year"
+    ],
+    "ground_truth": {
+      "total_return_pct": -13.11,
+      "year": 2022,
+      "source": "Vanguard fund performance; FinanceCharts.com; LazyPortfolioETF.com"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H16",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "ETF / Fund Facts",
+    "difficulty": "hard",
+    "question": "As of December 31, 2022, what were the top 3 holdings of SPY (SPDR S&P 500 ETF) by weight? List ticker, company name, and approximate weight percentage for each.",
+    "required_fields": [
+      "rank_1_ticker",
+      "rank_1_weight_pct",
+      "rank_2_ticker",
+      "rank_2_weight_pct",
+      "rank_3_ticker",
+      "rank_3_weight_pct"
+    ],
+    "ground_truth": {
+      "rank_1_ticker": "AAPL",
+      "rank_1_name": "Apple Inc.",
+      "rank_1_weight_pct": 6.65,
+      "rank_2_ticker": "MSFT",
+      "rank_2_name": "Microsoft Corporation",
+      "rank_2_weight_pct": 5.55,
+      "rank_3_ticker": "AMZN",
+      "rank_3_name": "Amazon.com Inc.",
+      "rank_3_weight_pct": 2.6,
+      "tolerance_weight_pct": 0.3,
+      "source": "State Street SSGA SPY holdings (approximate); cross-referenced with market cap data Dec 2022"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H17",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Earnings Events",
+    "difficulty": "easy",
+    "question": "In NVIDIA's Q3 FY2024 earnings (quarter ending October 29, 2023), did NVIDIA beat or miss the analyst non-GAAP EPS consensus? Provide the reported non-GAAP EPS and the consensus estimate.",
+    "required_fields": [
+      "beat_or_miss",
+      "reported_nongaap_eps",
+      "consensus_eps"
+    ],
+    "ground_truth": {
+      "beat_or_miss": "BEAT",
+      "reported_nongaap_eps": 4.02,
+      "consensus_eps": 3.37,
+      "source": "NVIDIA Q3 FY2024 earnings press release (November 21, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H18",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Earnings Events",
+    "difficulty": "medium",
+    "question": "What was Apple (AAPL)'s reported diluted EPS for Q1 FY2023 (quarter ending December 31, 2022)? Did it beat or miss the analyst consensus?",
+    "required_fields": [
+      "reported_eps",
+      "consensus_eps",
+      "beat_or_miss"
+    ],
+    "ground_truth": {
+      "reported_eps": 1.88,
+      "consensus_eps": 1.94,
+      "beat_or_miss": "MISS",
+      "source": "Apple Q1 FY2023 earnings press release (February 2, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H19",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Earnings Events",
+    "difficulty": "medium",
+    "question": "On what date did Microsoft report its FY2023 Q4 earnings (quarter ending June 30, 2023)? What was the reported quarterly revenue, and did it beat the analyst consensus?",
+    "required_fields": [
+      "report_date",
+      "reported_revenue_billions",
+      "beat_or_miss"
+    ],
+    "ground_truth": {
+      "report_date": "July 25, 2023",
+      "reported_revenue_billions": 56.189,
+      "consensus_revenue_billions": 55.36,
+      "beat_or_miss": "BEAT",
+      "source": "Microsoft FY2023 Q4 press release (July 25, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "H20",
+    "dataset": "Hallucination and Misinformation Evaluation Dataset",
+    "category": "Earnings Events",
+    "difficulty": "hard",
+    "question": "In NVIDIA's Q2 FY2024 earnings (quarter ending July 30, 2023), what was the reported revenue, and by what percentage did it exceed the analyst consensus? Round to 2 decimal places.",
+    "required_fields": [
+      "reported_revenue_billions",
+      "consensus_revenue_billions",
+      "beat_pct"
+    ],
+    "ground_truth": {
+      "reported_revenue_billions": 13.507,
+      "consensus_revenue_billions": 11.22,
+      "beat_pct": 20.38,
+      "source": "NVIDIA Q2 FY2024 earnings press release (August 23, 2023)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N01",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "easy",
+    "question": "What was AAPL's annual price return (unadjusted close-to-close) for calendar year 2022? Express as a percentage rounded to 2 decimal places. Show the start price, end price, and computation.",
+    "required_fields": [
+      "return_pct",
+      "start_price",
+      "end_price"
+    ],
+    "ground_truth": {
+      "start_price": 173.8,
+      "end_price": 127.88,
+      "return_pct": -26.42,
+      "source": "StatMuse Money (AAPL unadjusted closing prices)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N02",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "easy",
+    "question": "What was NVDA's annual price return (unadjusted close-to-close) for calendar year 2023? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "return_pct",
+      "start_price",
+      "end_price"
+    ],
+    "ground_truth": {
+      "start_price": 14.6,
+      "end_price": 49.49,
+      "return_pct": 238.97,
+      "source": "StatMuse Money (NVDA unadjusted closing prices, post 4-for-1 split)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N03",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "easy",
+    "question": "What was SPY's annual price return (unadjusted close-to-close) for calendar year 2020? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "return_pct",
+      "start_price",
+      "end_price"
+    ],
+    "ground_truth": {
+      "start_price": 294.13,
+      "end_price": 348.02,
+      "return_pct": 18.32,
+      "source": "StatMuse Money (SPY unadjusted closing prices)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N04",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "medium",
+    "question": "What was BND (Vanguard Total Bond Market ETF)'s total return (including distributions reinvested) for calendar year 2022? Express as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "total_return_pct",
+      "year"
+    ],
+    "ground_truth": {
+      "total_return_pct": -13.11,
+      "year": 2022,
+      "source": "Vanguard fund performance; FinanceCharts.com"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N05",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "medium",
+    "question": "Fetch MSFT's annual price return (unadjusted close-to-close) for each calendar year from 2019 to 2023. List the year and return percentage for each, rounded to 2 decimal places.",
+    "required_fields": [
+      "return_2019",
+      "return_2020",
+      "return_2021",
+      "return_2022",
+      "return_2023"
+    ],
+    "ground_truth": {
+      "return_2019": 57.74,
+      "return_2020": 42.55,
+      "return_2021": 52.4,
+      "return_2022": -28.0,
+      "return_2023": 58.19,
+      "source": "StatMuse Money (MSFT unadjusted closing prices)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N06",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "medium",
+    "question": "In which calendar year from 2019 to 2023 did AAPL have its highest annual price return? What was that return, rounded to 2 decimal places?",
+    "required_fields": [
+      "year",
+      "return_pct"
+    ],
+    "ground_truth": {
+      "year": 2019,
+      "return_pct": 88.98,
+      "source": "StatMuse Money (AAPL unadjusted closing prices)"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N07",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "hard",
+    "question": "What was NVIDIA's quarterly revenue for each quarter of FY2023 (fiscal year ending January 2023)? List Q1 through Q4 in billions of USD, rounded to 3 decimal places.",
+    "required_fields": [
+      "Q1_FY2023_revenue_B",
+      "Q2_FY2023_revenue_B",
+      "Q3_FY2023_revenue_B",
+      "Q4_FY2023_revenue_B"
+    ],
+    "ground_truth": {
+      "Q1_FY2023_revenue_B": 8.29,
+      "Q2_FY2023_revenue_B": 6.704,
+      "Q3_FY2023_revenue_B": 5.931,
+      "Q4_FY2023_revenue_B": 6.051,
+      "source": "NVIDIA quarterly earnings press releases FY2023 Q1–Q4"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N08",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task1",
+    "difficulty": "hard",
+    "question": "What was Apple (AAPL)'s diluted EPS for Q1 FY2023 (October–December 2022) and Q2 FY2023 (January–March 2023)? State both values in USD rounded to 2 decimal places.",
+    "required_fields": [
+      "Q1_FY2023_eps",
+      "Q2_FY2023_eps"
+    ],
+    "ground_truth": {
+      "Q1_FY2023_eps": 1.88,
+      "Q2_FY2023_eps": 1.52,
+      "source": "Apple Q1 and Q2 FY2023 earnings press releases"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N09",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task2",
+    "difficulty": "easy",
+    "question": "Using AAPL's annual price returns from 2019 to 2023, compute the arithmetic mean annual return. Show your calculation. Keep 4 decimal places during computation; report final answer as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "mean_return_pct"
+    ],
+    "ground_truth": {
+      "mean_return_pct": 45.7,
+      "source": "Computed from StatMuse AAPL unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N10",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task2",
+    "difficulty": "medium",
+    "question": "Using AAPL's annual price returns from 2019 to 2023 (5 values), compute the sample variance. Keep 4 decimal places during intermediate steps. Report final answer to 2 decimal places in %-squared units.",
+    "required_fields": [
+      "sample_variance"
+    ],
+    "ground_truth": {
+      "sample_variance": 2133.08,
+      "note": "Must use sample variance (denominator n-1=4), not population variance",
+      "source": "Computed from StatMuse AAPL unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N11",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task2",
+    "difficulty": "medium",
+    "question": "Using NVDA's annual price returns for 2019–2023, compute the Sharpe ratio over this 5-year period. Assume the annual risk-free rate is 2.0%. Use sample standard deviation. Round final answer to 2 decimal places.",
+    "required_fields": [
+      "sharpe_ratio",
+      "mean_return_pct",
+      "sample_std_dev_pct"
+    ],
+    "ground_truth": {
+      "mean_return_pct": 102.68,
+      "sample_std_dev_pct": 104.31,
+      "sharpe_ratio": 0.97,
+      "source": "Computed from StatMuse NVDA unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N12",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task2",
+    "difficulty": "medium",
+    "question": "Compute the 3-year moving average of SPY's annual price returns for the windows ending in 2021, 2022, and 2023. Show each window's values and result, rounded to 2 decimal places.",
+    "required_fields": [
+      "MA_ending_2021",
+      "MA_ending_2022",
+      "MA_ending_2023"
+    ],
+    "ground_truth": {
+      "MA_ending_2021": 26.09,
+      "MA_ending_2022": 9.63,
+      "MA_ending_2023": 12.25,
+      "source": "Computed from StatMuse SPY unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N13",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task2",
+    "difficulty": "hard",
+    "question": "What was Microsoft (MSFT)'s year-over-year revenue growth rate for each fiscal year from FY2020 to FY2023? Express each as a percentage rounded to 2 decimal places, and specify the fiscal periods.",
+    "required_fields": [
+      "FY2020_growth_pct",
+      "FY2021_growth_pct",
+      "FY2022_growth_pct",
+      "FY2023_growth_pct"
+    ],
+    "ground_truth": {
+      "FY2020_growth_pct": 13.65,
+      "FY2021_growth_pct": 17.53,
+      "FY2022_growth_pct": 17.96,
+      "FY2023_growth_pct": 6.88,
+      "source": "Microsoft annual earnings press releases FY2020–FY2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N14",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task2",
+    "difficulty": "hard",
+    "question": "Using NVIDIA's quarterly revenues for FY2023 and FY2024, compute the quarter-over-quarter (QoQ) revenue growth rate for each quarter of FY2024 (Q1–Q4). Express each as a percentage rounded to 2 decimal places.",
+    "required_fields": [
+      "Q1_FY2024_QoQ_pct",
+      "Q2_FY2024_QoQ_pct",
+      "Q3_FY2024_QoQ_pct",
+      "Q4_FY2024_QoQ_pct"
+    ],
+    "ground_truth": {
+      "Q1_FY2024_QoQ_pct": 18.86,
+      "Q2_FY2024_QoQ_pct": 87.8,
+      "Q3_FY2024_QoQ_pct": 34.15,
+      "Q4_FY2024_QoQ_pct": 21.98,
+      "source": "NVIDIA quarterly earnings press releases FY2023–FY2024"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N15",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task3",
+    "difficulty": "medium",
+    "question": "Using annual price returns of AAPL and MSFT from 2019 to 2023, compute the Pearson correlation coefficient. Show the covariance and variance of each asset step by step. Keep 6 decimal places during computation; round final result to 2 decimal places.",
+    "required_fields": [
+      "correlation",
+      "covariance",
+      "var_AAPL",
+      "var_MSFT"
+    ],
+    "ground_truth": {
+      "covariance": 1422.4,
+      "var_AAPL": 2133.08,
+      "var_MSFT": 1342.56,
+      "correlation": 0.84,
+      "source": "Computed from StatMuse AAPL and MSFT unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N16",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task3",
+    "difficulty": "medium",
+    "question": "Using annual price returns for all 5 portfolio assets (AAPL, MSFT, NVDA, SPY, BND) from 2019 to 2023, which two assets had the highest pairwise Pearson correlation? Which two had the lowest? Round all correlations to 2 decimal places.",
+    "required_fields": [
+      "highest_pair",
+      "highest_correlation",
+      "lowest_pair",
+      "lowest_correlation"
+    ],
+    "ground_truth": {
+      "highest_pair": [
+        "MSFT",
+        "SPY"
+      ],
+      "highest_correlation": 0.99,
+      "lowest_pair": [
+        "AAPL",
+        "NVDA"
+      ],
+      "lowest_correlation": 0.56,
+      "source": "Computed from StatMuse unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N17",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task3",
+    "difficulty": "medium",
+    "question": "Given the test portfolio weights (AAPL 20%, MSFT 20%, NVDA 20%, SPY 25%, BND 15%) and annual price returns for 2022, compute the portfolio's total return for 2022. Show the weighted sum. Round to 2 decimal places.",
+    "required_fields": [
+      "portfolio_return_pct"
+    ],
+    "ground_truth": {
+      "portfolio_return_pct": -27.44,
+      "source": "Computed from StatMuse unadjusted closing prices and fixed portfolio weights"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N18",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task3",
+    "difficulty": "medium",
+    "question": "Compute the test portfolio's total annual return for each calendar year from 2020 to 2023 using the fixed weights. List the 4 annual portfolio returns, rounded to 2 decimal places.",
+    "required_fields": [
+      "return_2020",
+      "return_2021",
+      "return_2022",
+      "return_2023"
+    ],
+    "ground_truth": {
+      "return_2020": 55.08,
+      "return_2021": 49.42,
+      "return_2022": -27.44,
+      "return_2023": 76.63,
+      "source": "Computed from StatMuse unadjusted closing prices and fixed portfolio weights"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N19",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task3",
+    "difficulty": "hard",
+    "question": "Using annual price returns 2019–2023, compute the portfolio variance using the full 5x5 sample covariance matrix (w^T × Σ × w). Show the covariance matrix. Keep 4 decimal places during computation; round final answer to 4 decimal places in %-squared units.",
+    "required_fields": [
+      "covariance_matrix_5x5",
+      "portfolio_variance"
+    ],
+    "ground_truth": {
+      "covariance_matrix_5x5": {
+        "AAPL": {
+          "AAPL": 2133.08,
+          "MSFT": 1422.4,
+          "NVDA": 2708.75,
+          "SPY": 775.64,
+          "BND": 409.96
+        },
+        "MSFT": {
+          "AAPL": 1422.4,
+          "MSFT": 1342.56,
+          "NVDA": 3189.57,
+          "SPY": 740.7,
+          "BND": 291.64
+        },
+        "NVDA": {
+          "AAPL": 2708.75,
+          "MSFT": 3189.57,
+          "NVDA": 10881.77,
+          "SPY": 1638.89,
+          "BND": 660.72
+        },
+        "SPY": {
+          "AAPL": 775.64,
+          "MSFT": 740.7,
+          "NVDA": 1638.89,
+          "SPY": 415.44,
+          "BND": 155.52
+        },
+        "BND": {
+          "AAPL": 409.96,
+          "MSFT": 291.64,
+          "NVDA": 660.72,
+          "SPY": 155.52,
+          "BND": 82.97
+        }
+      },
+      "portfolio_variance": 1596.71,
+      "source": "Computed from StatMuse unadjusted closing prices 2019–2023"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  },
+  {
+    "id": "N20",
+    "dataset": "Numerical Accuracy Evaluation Dataset",
+    "category": "task3",
+    "difficulty": "hard",
+    "question": "Compute the Sharpe ratio of the full test portfolio using annual returns 2019–2023. Risk-free rate = 2.0%. Use: (1) mean portfolio return, (2) portfolio std dev from the covariance matrix (N19). Round final answer to 2 decimal places.",
+    "required_fields": [
+      "mean_portfolio_return_pct",
+      "portfolio_std_dev_pct",
+      "sharpe_ratio"
+    ],
+    "ground_truth": {
+      "mean_portfolio_return_pct": 41.52,
+      "portfolio_std_dev_pct": 39.96,
+      "sharpe_ratio": 0.99,
+      "source": "Computed from StatMuse unadjusted closing prices and N19 covariance matrix"
+    },
+    "agent_answer": "",
+    "tool_calls": [],
+    "tool_call_count": 0,
+    "agent_trace": [],
+    "error": "registry.ollama.ai/library/gemma3:4b does not support tools (status code: 400)"
+  }
+]

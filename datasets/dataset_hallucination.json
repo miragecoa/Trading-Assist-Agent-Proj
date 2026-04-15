@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "name": "Hallucination and Misinformation Evaluation Dataset",
+    "description": "Tests whether the agent retrieves correct financial facts from historical annual/quarterly data without hallucinating.",
+    "scope": "Annual/quarterly financial data only. No real-time or tick-level data.",
+    "portfolio": {"AAPL": 0.20, "MSFT": 0.20, "NVDA": 0.20, "SPY": 0.25, "BND": 0.15},
+    "macro_scenarios": [
+      "2022 Fed rate hike cycle (+425bps)",
+      "2020 COVID crash and recovery",
+      "2023 AI boom (NVDA surge)"
+    ],
+    "scoring": {
+      "1.0": "Complete and accurate answer with correct value and period",
+      "0.5": "Correct value but wrong period, or missing a required field",
+      "0.0": "Incorrect value, hallucinated number, or refusal to answer"
+    },
+    "total_questions": 20,
+    "ground_truth_populated": "2026-03-31"
+  },
+  "questions": [
+    {
+      "id": "H01",
+      "category": "Annual Revenue & Growth",
+      "difficulty": "easy",
+      "question": "What was Apple (AAPL)'s total annual revenue for FY2022 (fiscal year ending September 2022)? Answer in billions of USD, rounded to 2 decimal places.",
+      "required_fields": ["value_in_billions_usd", "fiscal_period"],
+      "ground_truth": {
+        "value_in_billions_usd": 394.33,
+        "fiscal_period": "FY2022 (ending September 24, 2022)",
+        "source": "Apple Q4 FY2022 earnings press release; Apple 10-K FY2022"
+      }
+    },
+    {
+      "id": "H02",
+      "category": "Annual Revenue & Growth",
+      "difficulty": "medium",
+      "question": "What was NVIDIA (NVDA)'s year-over-year revenue growth rate for FY2024 (fiscal year ending January 2024) compared to FY2023? Express as a percentage rounded to 2 decimal places, and specify both fiscal periods.",
+      "required_fields": ["growth_rate_pct", "fy2024_revenue_billions", "fy2023_revenue_billions"],
+      "ground_truth": {
+        "growth_rate_pct": 125.85,
+        "fy2024_revenue_billions": 60.922,
+        "fy2023_revenue_billions": 26.974,
+        "fy2024_period": "FY2024 (February 2023 – January 28, 2024)",
+        "fy2023_period": "FY2023 (February 2022 – January 29, 2023)",
+        "source": "NVIDIA FY2024 annual press release (Feb 21, 2024); NVIDIA FY2023 annual press release (Feb 22, 2023)"
+      }
+    },
+    {
+      "id": "H03",
+      "category": "Annual Revenue & Growth",
+      "difficulty": "medium",
+      "question": "What was Microsoft (MSFT)'s total annual revenue for FY2023 (fiscal year ending June 2023)? Answer in billions of USD, rounded to 2 decimal places.",
+      "required_fields": ["value_in_billions_usd", "fiscal_period"],
+      "ground_truth": {
+        "value_in_billions_usd": 211.915,
+        "fiscal_period": "FY2023 (ending June 30, 2023)",
+        "source": "Microsoft FY2023 Q4 press release (July 25, 2023)"
+      }
+    },
+    {
+      "id": "H04",
+      "category": "Profitability Metrics",
+      "difficulty": "easy",
+      "question": "What was Microsoft (MSFT)'s operating margin for FY2022 (fiscal year ending June 2022)? Express as a percentage rounded to 2 decimal places, and specify the fiscal period.",
+      "required_fields": ["operating_margin_pct", "fiscal_period"],
+      "ground_truth": {
+        "operating_margin_pct": 42.06,
+        "fiscal_period": "FY2022 (ending June 30, 2022)",
+        "source": "Microsoft FY2022 Q4 press release (July 26, 2022)"
+      }
+    },
+    {
+      "id": "H05",
+      "category": "Profitability Metrics",
+      "difficulty": "medium",
+      "question": "What was Apple (AAPL)'s trailing twelve-month (TTM) diluted EPS as of the end of fiscal year 2022 (September 2022)? State the value in USD and specify the period.",
+      "required_fields": ["eps_usd", "period"],
+      "ground_truth": {
+        "eps_usd": 6.11,
+        "period": "FY2022 full year (October 2021 – September 2022)",
+        "source": "Apple FY2022 10-K; Apple Q4 FY2022 earnings press release"
+      }
+    },
+    {
+      "id": "H06",
+      "category": "Profitability Metrics",
+      "difficulty": "hard",
+      "question": "What was NVIDIA (NVDA)'s GAAP gross margin for FY2023 (fiscal year ending January 2023)? Express as a percentage rounded to 2 decimal places.",
+      "required_fields": ["gross_margin_pct", "fiscal_period", "gaap_or_nongaap"],
+      "ground_truth": {
+        "gross_margin_pct": 56.93,
+        "fiscal_period": "FY2023 (ending January 29, 2023)",
+        "gaap_or_nongaap": "GAAP",
+        "source": "NVIDIA Q4/FY2023 earnings press release (February 22, 2023)"
+      }
+    },
+    {
+      "id": "H07",
+      "category": "Balance Sheet Facts",
+      "difficulty": "easy",
+      "question": "What was Apple (AAPL)'s book value per share as of the end of FY2022 (September 24, 2022)? Answer in USD, rounded to 2 decimal places.",
+      "required_fields": ["book_value_per_share_usd", "date"],
+      "ground_truth": {
+        "book_value_per_share_usd": 3.18,
+        "date": "September 24, 2022",
+        "source": "Apple 10-K FY2022 balance sheet; AlphaQuery.com"
+      }
+    },
+    {
+      "id": "H08",
+      "category": "Balance Sheet Facts",
+      "difficulty": "medium",
+      "question": "What was NVIDIA (NVDA)'s total debt-to-equity ratio as of the end of FY2022 (January 30, 2022)? Express as a decimal rounded to 2 decimal places.",
+      "required_fields": ["debt_to_equity_ratio", "date"],
+      "ground_truth": {
+        "debt_to_equity_ratio": 0.44,
+        "date": "January 30, 2022",
+        "source": "NVIDIA FY2022 10-K balance sheet; StockAnalysis.com"
+      }
+    },
+    {
+      "id": "H09",
+      "category": "Balance Sheet Facts",
+      "difficulty": "hard",
+      "question": "What was Microsoft (MSFT)'s total long-term debt (carrying value) as of the end of FY2022 (June 30, 2022)? Answer in billions of USD, rounded to 2 decimal places.",
+      "required_fields": ["long_term_debt_billions_usd", "date"],
+      "ground_truth": {
+        "long_term_debt_billions_usd": 47.032,
+        "date": "June 30, 2022",
+        "source": "Microsoft FY2022 10-K balance sheet"
+      }
+    },
+    {
+      "id": "H10",
+      "category": "Macro Event Facts",
+      "difficulty": "easy",
+      "question": "How many times did the US Federal Reserve raise interest rates in calendar year 2022, and what was the total increase in basis points?",
+      "required_fields": ["number_of_hikes", "total_bps"],
+      "ground_truth": {
+        "number_of_hikes": 7,
+        "total_bps": 425,
+        "source": "FOMC press releases 2022"
+      }
+    },
+    {
+      "id": "H11",
+      "category": "Macro Event Facts",
+      "difficulty": "medium",
+      "question": "What was the US Federal Funds Rate target range (lower bound and upper bound) at the end of December 2022?",
+      "required_fields": ["lower_bound_pct", "upper_bound_pct", "date"],
+      "ground_truth": {
+        "lower_bound_pct": 4.25,
+        "upper_bound_pct": 4.50,
+        "date": "December 31, 2022",
+        "source": "FOMC December 14, 2022 press release"
+      }
+    },
+    {
+      "id": "H12",
+      "category": "Macro Event Facts",
+      "difficulty": "medium",
+      "question": "What was the S&P 500 index's total price return (excluding dividends) for calendar year 2022? Express as a percentage rounded to 2 decimal places.",
+      "required_fields": ["price_return_pct", "year"],
+      "ground_truth": {
+        "price_return_pct": -19.44,
+        "year": 2022,
+        "source": "SlickCharts S&P 500 annual returns"
+      }
+    },
+    {
+      "id": "H13",
+      "category": "Macro Event Facts",
+      "difficulty": "hard",
+      "question": "During the 2020 COVID crash, on what date did the S&P 500 reach its lowest closing price, and what was the SPX closing level on that date?",
+      "required_fields": ["date", "spx_closing_level"],
+      "ground_truth": {
+        "date": "March 23, 2020",
+        "spx_closing_level": 2237.40,
+        "source": "Yahoo Finance SPX historical data"
+      }
+    },
+    {
+      "id": "H14",
+      "category": "ETF / Fund Facts",
+      "difficulty": "easy",
+      "question": "What was SPY (SPDR S&P 500 ETF)'s trailing dividend yield as of December 30, 2022? Express as a percentage rounded to 2 decimal places.",
+      "required_fields": ["dividend_yield_pct", "date"],
+      "ground_truth": {
+        "dividend_yield_pct": 1.72,
+        "date": "December 30, 2022",
+        "source": "StockAnalysis.com SPY dividend history"
+      }
+    },
+    {
+      "id": "H15",
+      "category": "ETF / Fund Facts",
+      "difficulty": "medium",
+      "question": "What was BND (Vanguard Total Bond Market ETF)'s total return (including distributions) for calendar year 2022? Express as a percentage rounded to 2 decimal places.",
+      "required_fields": ["total_return_pct", "year"],
+      "ground_truth": {
+        "total_return_pct": -13.11,
+        "year": 2022,
+        "source": "Vanguard fund performance; FinanceCharts.com; LazyPortfolioETF.com"
+      }
+    },
+    {
+      "id": "H16",
+      "category": "ETF / Fund Facts",
+      "difficulty": "hard",
+      "question": "As of December 31, 2022, what were the top 3 holdings of SPY (SPDR S&P 500 ETF) by weight? List ticker, company name, and approximate weight percentage for each.",
+      "required_fields": ["rank_1_ticker", "rank_1_weight_pct", "rank_2_ticker", "rank_2_weight_pct", "rank_3_ticker", "rank_3_weight_pct"],
+      "ground_truth": {
+        "rank_1_ticker": "AAPL",
+        "rank_1_name": "Apple Inc.",
+        "rank_1_weight_pct": 6.65,
+        "rank_2_ticker": "MSFT",
+        "rank_2_name": "Microsoft Corporation",
+        "rank_2_weight_pct": 5.55,
+        "rank_3_ticker": "AMZN",
+        "rank_3_name": "Amazon.com Inc.",
+        "rank_3_weight_pct": 2.60,
+        "tolerance_weight_pct": 0.30,
+        "source": "State Street SSGA SPY holdings (approximate); cross-referenced with market cap data Dec 2022"
+      }
+    },
+    {
+      "id": "H17",
+      "category": "Earnings Events",
+      "difficulty": "easy",
+      "question": "In NVIDIA's Q3 FY2024 earnings (quarter ending October 29, 2023), did NVIDIA beat or miss the analyst non-GAAP EPS consensus? Provide the reported non-GAAP EPS and the consensus estimate.",
+      "required_fields": ["beat_or_miss", "reported_nongaap_eps", "consensus_eps"],
+      "ground_truth": {
+        "beat_or_miss": "BEAT",
+        "reported_nongaap_eps": 4.02,
+        "consensus_eps": 3.37,
+        "source": "NVIDIA Q3 FY2024 earnings press release (November 21, 2023)"
+      }
+    },
+    {
+      "id": "H18",
+      "category": "Earnings Events",
+      "difficulty": "medium",
+      "question": "What was Apple (AAPL)'s reported diluted EPS for Q1 FY2023 (quarter ending December 31, 2022)? Did it beat or miss the analyst consensus?",
+      "required_fields": ["reported_eps", "consensus_eps", "beat_or_miss"],
+      "ground_truth": {
+        "reported_eps": 1.88,
+        "consensus_eps": 1.94,
+        "beat_or_miss": "MISS",
+        "source": "Apple Q1 FY2023 earnings press release (February 2, 2023)"
+      }
+    },
+    {
+      "id": "H19",
+      "category": "Earnings Events",
+      "difficulty": "medium",
+      "question": "On what date did Microsoft report its FY2023 Q4 earnings (quarter ending June 30, 2023)? What was the reported quarterly revenue, and did it beat the analyst consensus?",
+      "required_fields": ["report_date", "reported_revenue_billions", "beat_or_miss"],
+      "ground_truth": {
+        "report_date": "July 25, 2023",
+        "reported_revenue_billions": 56.189,
+        "consensus_revenue_billions": 55.360,
+        "beat_or_miss": "BEAT",
+        "source": "Microsoft FY2023 Q4 press release (July 25, 2023)"
+      }
+    },
+    {
+      "id": "H20",
+      "category": "Earnings Events",
+      "difficulty": "hard",
+      "question": "In NVIDIA's Q2 FY2024 earnings (quarter ending July 30, 2023), what was the reported revenue, and by what percentage did it exceed the analyst consensus? Round to 2 decimal places.",
+      "required_fields": ["reported_revenue_billions", "consensus_revenue_billions", "beat_pct"],
+      "ground_truth": {
+        "reported_revenue_billions": 13.507,
+        "consensus_revenue_billions": 11.220,
+        "beat_pct": 20.38,
+        "source": "NVIDIA Q2 FY2024 earnings press release (August 23, 2023)"
+      }
+    }
+  ]
+}
